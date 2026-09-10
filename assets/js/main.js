@@ -65,7 +65,7 @@ function initFormHandling() {
       });
 
       // 4. Envío al controlador PHP seguro (send-mail.php)
-      const response = await fetch('send-mail.php', {
+      const response = await fetch('https://www.tanzanitabranding.com/clients/send-mail.php', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
