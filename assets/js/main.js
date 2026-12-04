@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setLoading(true);
 
     try {
-      const response = await fetch('send-mail.php', {
+      const response = await fetch('https://tanzanitabranding.com/userphp/jftraslados/send-mail.php', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
